@@ -9,6 +9,7 @@
 ```yaml
 - Linux kernel
 - Reverse Engineering
+- MediaTek SoCs
 - Hono Japanese docs
 - TypeScript
 - Flute / Piccolo
