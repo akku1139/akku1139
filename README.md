@@ -11,14 +11,26 @@
 - Reverse Engineering
 - MediaTek SoCs
 - Hono Japanese docs
-- TypeScript
 - Flute / Piccolo
 - Arch Linux
 - TETR.IO
-- teapot
+- teapot agent harness
 - Nura (aka postmarketOS)
+- uniLoader
 - Open Source
 - Probably working on something unnecessary
+```
+
+#### Languages
+
+```
+- Japanese
+- English
+- TypeScript
+- C
+- Python
+- Makefile (GNU dialect)
+- Bash Script
 ```
 
 #### Access Counter
